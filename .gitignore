@@ -1,0 +1,25 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ADK
+**/.adk/
+**/session_history.json
+**/logs/
+
+# Secrets
+credentials.json
+**/.env
+token.json
+
+# IDEs
+.vscode/
+.idea/
